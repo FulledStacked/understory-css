@@ -1,0 +1,32 @@
+.demo-masthead {
+  border-bottom: 1px solid var(--us-line);
+  background: rgba(250, 247, 240, 0.95);
+  backdrop-filter: blur(8px);
+}
+.demo-masthead-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .85rem 1.25rem;
+}
+.demo-brand {
+  display: flex; align-items: center; gap: .6rem;
+  text-decoration: none; color: var(--us-ink);
+  font-family: var(--us-serif); font-size: 1.05rem; font-weight: 600;
+}
+.demo-brand-mark {
+  width: 28px; height: 28px; display: grid; place-items: center;
+  background: var(--us-moss); color: var(--us-bg); border-radius: 6px;
+  font-family: var(--us-serif); font-weight: 700;
+}
+.demo-nav a { color: var(--us-ink-soft); text-decoration: none; font-size: .92rem; }
+.demo-nav a:hover { color: var(--us-moss); }
+
+.demo-footer {
+  border-top: 1px solid var(--us-line);
+  padding: 1.5rem 1.25rem;
+  color: var(--us-ink-mute);
+  font-size: .82rem;
+  background: var(--us-panel);
+}
+.demo-footer-inner {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem;
+}
