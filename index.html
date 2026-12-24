@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Understory CSS — A small, opinionated starter</title>
+  <meta name="description" content="A small, opinionated CSS starter. ~3KB, no build step, aesthetic first." />
+  <link rel="stylesheet" href="understory.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="demo-masthead">
+    <div class="us-wrap demo-masthead-inner">
+      <a href="./" class="demo-brand">
+        <span class="demo-brand-mark">U</span>
+        <span>Understory CSS</span>
+      </a>
+      <nav class="demo-nav">
+        <a href="https://github.com/FulledStacked/understory-css" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="us-wrap us-narrow" style="padding-top:3rem;padding-bottom:3rem;">
+    <p class="us-eyebrow">Understory Studio · Project 07</p>
+    <h1 class="us-h1" style="margin:1rem 0 1.5rem;">A small, opinionated CSS starter.</h1>
+    <p class="us-lede" style="margin-bottom:2rem;">
+      ~3KB, no build step, aesthetic first. Drop one stylesheet into your page
+      and get the Understory look: cream, ink, moss.
+    </p>
+
+    <hr class="us-rule" />
+
+    <h2 class="us-h2" style="margin-bottom:1rem;">Typography</h2>
+    <p class="us-eyebrow">Eyebrow label</p>
+    <h3 class="us-h3" style="margin:1rem 0 .5rem;">Heading level 3</h3>
+    <p style="margin-bottom:.5rem;">Body text with <span class="us-code">inline code</span> and a <a href="#" style="color:var(--us-moss)">link</a>.</p>
+    <p class="us-muted">Muted helper text for secondary information.</p>
+
+    <hr class="us-rule" />
+
+    <h2 class="us-h2" style="margin-bottom:1rem;">Buttons</h2>
+    <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;">
+      <button class="us-btn">Primary</button>
+      <button class="us-btn-ghost">Ghost</button>
+      <button class="us-btn-danger">Danger</button>
+    </div>
+
+    <hr class="us-rule" />
+
+    <h2 class="us-h2" style="margin-bottom:1rem;">Card &amp; tags</h2>
+    <div class="us-card" style="margin-bottom:1rem;">
+      <h3 class="us-h3" style="margin-bottom:.5rem;">Card title</h3>
+      <p class="us-muted" style="margin-bottom:.75rem;">A small card component with panel background and hairline border.</p>
+      <div style="display:flex;gap:.35rem;flex-wrap:wrap;">
+        <span class="us-tag">design</span>
+        <span class="us-tag">css</span>
+        <span class="us-tag">small</span>
+      </div>
+    </div>
+
+    <hr class="us-rule" />
+
+    <h2 class="us-h2" style="margin-bottom:1rem;">Code block</h2>
+    <pre class="us-pre"><code>&lt;link rel="stylesheet" href="understory.css" /&gt;</code></pre>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="us-wrap demo-footer-inner">
+      <p>© <span id="year"></span> <a href="https://FulledStacked.github.io/understory" style="color:inherit">Understory Studio</a> · Understory CSS is part of the family</p>
+      <p class="us-mono" style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.08em;">Small software, quietly made.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
